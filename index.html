@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rishi Nayini</title>
 <link rel="icon" href="/favicon.png">
-<meta name="claude:search" content="A minimal one-page personal portfolio website. Lists work experience, projects and contact links in plain text on a white page. Resembles a simple text-only developer homepage.">
 <meta name="description" content="Rishi Nayini — CS student at UT Dallas, aspiring ML engineer.">
 <script>
   try { var t = localStorage.getItem('theme'); } catch (e) {}
@@ -22,7 +21,6 @@
   }
   h1 { font-size: 22px; font-weight: 500; text-align: center; margin-bottom: 24px; }
   h2 { font-size: 15px; font-weight: 400; color: var(--muted); margin: 56px 0 16px; }
-  p, li { color: var(--fg); }
   .muted { color: var(--muted); }
   ul { list-style: none; }
   li { margin-bottom: 12px; }
@@ -53,8 +51,7 @@
   .bar a:hover, .bar button:hover, .bar :focus-visible { background: light-dark(#f4f4f4, #1c1c1c); }
   footer svg { width: 20px; height: 20px; display: block; }
   html, body { transition: background-color .35s ease, color .35s ease; }
-  .theme-wrap { position: fixed; top: 20px; right: 24px; display: flex; align-items: center; gap: 8px; color: var(--muted); cursor: pointer; }
-  .theme { all: unset; position: relative; width: 36px; height: 20px; border-radius: 10px; background: light-dark(#e9e9eb, #39393d); cursor: pointer; transition: background-color .3s ease; }
+  .theme { all: unset; position: fixed; top: 20px; right: 24px; width: 36px; height: 20px; border-radius: 10px; background: light-dark(#e9e9eb, #39393d); cursor: pointer; transition: background-color .3s ease; }
   .theme span { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.2), 0 0 1px rgba(0,0,0,.1); transition: transform .3s cubic-bezier(.3,1.3,.5,1), width .15s ease; }
   :root[data-theme=dark] .theme { background: #34c759; }
   :root[data-theme=dark] .theme span { transform: translateX(16px); }
@@ -66,7 +63,7 @@
 </head>
 <body>
 
-<label class="theme-wrap"><button class="theme" role="switch" aria-checked="false" aria-label="Dark mode"><span></span></button></label>
+<button class="theme" role="switch" aria-checked="false" aria-label="Dark mode"><span></span></button>
 
 <p class="clock" id="clock"></p>
 <h1>Rishi Nayini</h1>
